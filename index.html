@@ -277,12 +277,21 @@
   @media (max-width: 700px) {
     body {
       width: 100%;
+      margin: 0;
       overflow-x: hidden;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
     }
 
     img {
       max-width: 100%;
       height: auto;
+    }
+
+    input {
+      max-width: 100%;
     }
 
     .row, .row1, .row2, .row3, .row4 {
